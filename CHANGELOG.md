@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+
+- The Docker image is built on Ruby 3.4.13 and Bundler 4.0.25, up from Ruby
+  3.4.12 and Bundler 4.0.11. Yarn is updated to 4.19.0.
+
+### Security
+
+- Updated Ruby gems to clear the open Dependabot alerts, keeping to minor and
+  patch versions: Rails 8.1.4 to 8.1.4.1, `rack` 3.2.9, `addressable` 2.10.0,
+  `loofah` 2.25.3, `nokogiri` 1.19.7, `rails-html-sanitizer` 1.7.2,
+  `websocket-driver` 0.9.2 and `websocket-extensions` 0.3.0.
+- Updated JavaScript dependencies used by the Playwright and ESLint tooling:
+  `cross-spawn` 7.1.2, `node-gyp` 13.1.0 and `tar` 7.5.24.
+
 ## [2.3.5] - 2026-10-27
 
 ### Changed
