@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [2.3.6] - 2026-12-09
+
 ### Changed
 
 - The Docker image is built on Ruby 3.4.13 and Bundler 4.0.25, up from Ruby
