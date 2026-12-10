@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+
+- The Docker image is built on Alpine 3.25 and Bundler 4.1.0, up from Alpine
+  3.24 and Bundler 4.0.25. Alpine 3.25's `nodejs` package moves the image to
+  Node 26, and `.nvmrc` and the README now give Node 26 for local development
+  and the Playwright tests.
+
 ## [2.3.6] - 2026-12-09
 
 ### Changed
